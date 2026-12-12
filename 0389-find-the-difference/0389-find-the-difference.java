@@ -7,9 +7,8 @@ class Solution {
         for (int i = 0; i < t.length(); i++) {
             int index = t.charAt(i) - 'a';
             freq[index]--;
-            if (freq[index] < 0) {
+            if (freq[index] < 0) 
                 return t.charAt(i);
-            }
         }
         return ' ';
     }

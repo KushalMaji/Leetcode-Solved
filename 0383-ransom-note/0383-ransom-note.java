@@ -7,9 +7,8 @@ class Solution {
         }
         for (int i = 0; i < ransomNote.length(); i++) {
             char ch = ransomNote.charAt(i);
-            if (freq[ch - 'a'] == 0) {
+            if (freq[ch - 'a'] == 0) 
                 return false;
-            }
             freq[ch - 'a']--;
         }
         return true;

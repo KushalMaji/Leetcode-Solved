@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/KushalMaji/Leetcode-Solved/tree/master/0242-valid-anagram) |
+| [0387-first-unique-character-in-a-string](https://github.com/KushalMaji/Leetcode-Solved/tree/master/0387-first-unique-character-in-a-string) |
 | [0645-set-mismatch](https://github.com/KushalMaji/Leetcode-Solved/tree/master/0645-set-mismatch) |
 ## String
 |  |
@@ -13,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0058-length-of-last-word](https://github.com/KushalMaji/Leetcode-Solved/tree/master/0058-length-of-last-word) |
 | [0242-valid-anagram](https://github.com/KushalMaji/Leetcode-Solved/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/KushalMaji/Leetcode-Solved/tree/master/0344-reverse-string) |
+| [0387-first-unique-character-in-a-string](https://github.com/KushalMaji/Leetcode-Solved/tree/master/0387-first-unique-character-in-a-string) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/KushalMaji/Leetcode-Solved/tree/master/0557-reverse-words-in-a-string-iii) |
 ## Sorting
 |  |
@@ -89,4 +91,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/KushalMaji/Leetcode-Solved/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Queue
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/KushalMaji/Leetcode-Solved/tree/master/0387-first-unique-character-in-a-string) |
+## Counting
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/KushalMaji/Leetcode-Solved/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->

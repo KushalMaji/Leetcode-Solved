@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/KushalMaji/Leetcode-Solved/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/KushalMaji/Leetcode-Solved/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/KushalMaji/Leetcode-Solved/tree/master/0389-find-the-difference) |
+| [0415-add-strings](https://github.com/KushalMaji/Leetcode-Solved/tree/master/0415-add-strings) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/KushalMaji/Leetcode-Solved/tree/master/0557-reverse-words-in-a-string-iii) |
 ## Sorting
 |  |
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0415-add-strings](https://github.com/KushalMaji/Leetcode-Solved/tree/master/0415-add-strings) |
 | [1929-concatenation-of-array](https://github.com/KushalMaji/Leetcode-Solved/tree/master/1929-concatenation-of-array) |
 ## Bit Manipulation
 |  |
@@ -53,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0066-plus-one](https://github.com/KushalMaji/Leetcode-Solved/tree/master/0066-plus-one) |
+| [0415-add-strings](https://github.com/KushalMaji/Leetcode-Solved/tree/master/0415-add-strings) |
 ## Two Pointers
 |  |
 | ------- |

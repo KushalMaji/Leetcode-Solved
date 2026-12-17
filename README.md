@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/KushalMaji/Leetcode-Solved/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/KushalMaji/Leetcode-Solved/tree/master/0389-find-the-difference) |
 | [0645-set-mismatch](https://github.com/KushalMaji/Leetcode-Solved/tree/master/0645-set-mismatch) |
+| [0819-most-common-word](https://github.com/KushalMaji/Leetcode-Solved/tree/master/0819-most-common-word) |
 ## String
 |  |
 | ------- |
@@ -24,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0434-number-of-segments-in-a-string](https://github.com/KushalMaji/Leetcode-Solved/tree/master/0434-number-of-segments-in-a-string) |
 | [0520-detect-capital](https://github.com/KushalMaji/Leetcode-Solved/tree/master/0520-detect-capital) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/KushalMaji/Leetcode-Solved/tree/master/0557-reverse-words-in-a-string-iii) |
+| [0819-most-common-word](https://github.com/KushalMaji/Leetcode-Solved/tree/master/0819-most-common-word) |
 ## Sorting
 |  |
 | ------- |
@@ -42,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/KushalMaji/Leetcode-Solved/tree/master/0485-max-consecutive-ones) |
 | [0628-maximum-product-of-three-numbers](https://github.com/KushalMaji/Leetcode-Solved/tree/master/0628-maximum-product-of-three-numbers) |
 | [0645-set-mismatch](https://github.com/KushalMaji/Leetcode-Solved/tree/master/0645-set-mismatch) |
+| [0819-most-common-word](https://github.com/KushalMaji/Leetcode-Solved/tree/master/0819-most-common-word) |
 | [1470-shuffle-the-array](https://github.com/KushalMaji/Leetcode-Solved/tree/master/1470-shuffle-the-array) |
 | [1929-concatenation-of-array](https://github.com/KushalMaji/Leetcode-Solved/tree/master/1929-concatenation-of-array) |
 ## Simulation
@@ -116,4 +119,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0383-ransom-note](https://github.com/KushalMaji/Leetcode-Solved/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/KushalMaji/Leetcode-Solved/tree/master/0387-first-unique-character-in-a-string) |
+| [0819-most-common-word](https://github.com/KushalMaji/Leetcode-Solved/tree/master/0819-most-common-word) |
 <!---LeetCode Topics End-->

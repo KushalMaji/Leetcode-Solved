@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/KushalMaji/Leetcode-Solved/tree/master/0014-longest-common-prefix) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/KushalMaji/Leetcode-Solved/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0058-length-of-last-word](https://github.com/KushalMaji/Leetcode-Solved/tree/master/0058-length-of-last-word) |
 | [0151-reverse-words-in-a-string](https://github.com/KushalMaji/Leetcode-Solved/tree/master/0151-reverse-words-in-a-string) |
@@ -37,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/KushalMaji/Leetcode-Solved/tree/master/0014-longest-common-prefix) |
 | [0066-plus-one](https://github.com/KushalMaji/Leetcode-Solved/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/KushalMaji/Leetcode-Solved/tree/master/0075-sort-colors) |
 | [0136-single-number](https://github.com/KushalMaji/Leetcode-Solved/tree/master/0136-single-number) |
@@ -120,4 +122,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/KushalMaji/Leetcode-Solved/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/KushalMaji/Leetcode-Solved/tree/master/0387-first-unique-character-in-a-string) |
 | [0819-most-common-word](https://github.com/KushalMaji/Leetcode-Solved/tree/master/0819-most-common-word) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/KushalMaji/Leetcode-Solved/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
